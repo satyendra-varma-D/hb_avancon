@@ -22,13 +22,13 @@ export function Shell({ children }: { children: React.ReactNode }) {
       >
         <div className={cn("p-6 flex items-center transition-all", isCollapsed ? "justify-center px-4" : "justify-between")}>
           {!isCollapsed && (
-            <div className="flex items-center gap-2">
+            <NavLink to="/quotations" className="flex items-center gap-2">
               <img 
                 src={logo} 
                 alt="Avancon Logo" 
                 className="h-6 w-auto grayscale contrast-125"
               />
-            </div>
+            </NavLink>
           )}
           {isCollapsed && (
             <div className="w-8 h-8 bg-brand-900 rounded-lg flex items-center justify-center text-white font-bold text-xs uppercase">
