@@ -1,0 +1,6 @@
+{
+  "name": "Avancon Admin Panel",
+  "description": "Professional admin configurator for module management, featuring module creation, listing, and global system settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
